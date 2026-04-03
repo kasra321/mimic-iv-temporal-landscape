@@ -1,0 +1,18 @@
+# Data
+data/
+output/
+*.duckdb
+*.duckdb.wal
+*.ndjson
+*.ndjson.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db

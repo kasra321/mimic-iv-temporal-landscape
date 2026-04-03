@@ -1,0 +1,17 @@
+[project]
+name = "mimic-iv-temporal-landscape"
+version = "1.0.0"
+description = "EDA of MIMIC-IV ED vital signs: completeness, missingness mechanisms, and temporal modeling potential"
+requires-python = ">=3.11"
+
+dependencies = [
+    "duckdb>=1.0.0",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "scipy>=1.10",
+    "numpy>=1.24",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = ["jupyter>=1.0"]
